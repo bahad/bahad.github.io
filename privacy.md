@@ -11,7 +11,7 @@ permalink: /privacy
 This policy explains what information the Efes mobile game ("the game", "we")
 collects, why, who it is shared with and what your rights are.
 
-**Developer:** [DEVELOPER NAME]
+**Developer:** BAHADIR YILDIZ
 **Contact:** bahad41@gmail.com
 
 ## 1. Information you give us
@@ -145,7 +145,7 @@ changes, announce it in the game.
 Bu politika, Efes mobil oyununun ("oyun", "biz") hangi bilgileri neden
 topladığını, kimlerle paylaştığını ve haklarını açıklar.
 
-**Geliştirici:** [GELİŞTİRİCİ ADI]
+**Geliştirici:** BAHADIR YILDIZ
 **İletişim:** bahad41@gmail.com
 
 ## 1. Bize verdiğin bilgiler
